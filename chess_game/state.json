@@ -1,6 +1,9 @@
 {
   "game": 1,
-  "moves": [],
+  "moves": [
+    "e2e4",
+    "g8f6"
+  ],
   "visitors": 0,
   "bot": 0,
   "draws": 0
