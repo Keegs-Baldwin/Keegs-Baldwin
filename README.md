@@ -5,6 +5,11 @@ Away from the keyboard, I'm usually kitesurfing.
 
 [LinkedIn](https://www.linkedin.com/in/keigan-baldwin)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keegs-Baldwin/Keegs-Baldwin/output/rain-dark.svg">
+  <img alt="Digital rain revealing my GitHub contributions over the past year" src="https://raw.githubusercontent.com/Keegs-Baldwin/Keegs-Baldwin/output/rain-light.svg" width="100%">
+</picture>
+
 ## Projects
 
 <table>
