@@ -15,11 +15,7 @@ Away from the keyboard, I'm usually kitesurfing.
 
 A Zapier-style automation platform, built in a team of 4. I worked on the web and Android clients, including the workflow builder and accessibility.
 
-<img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" title="TypeScript">
-<img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React">
-<img src="https://skillicons.dev/icons?i=go" height="28" alt="Go" title="Go">
-<img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL">
-<img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker">
+<p><img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=go" height="28" alt="Go" title="Go"> <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL"> <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker"></p>
 
 **[View code](https://github.com/polcortadellas/AREA)**
 
@@ -30,7 +26,7 @@ A Zapier-style automation platform, built in a team of 4. I worked on the web an
 
 A neural network engine written from scratch. Trained on 465k chess positions, it detects check with 92% accuracy.
 
-<img src="https://skillicons.dev/icons?i=cpp" height="28" alt="C++" title="C++">
+<p><img src="https://skillicons.dev/icons?i=cpp" height="28" alt="C++" title="C++"></p>
 
 **[View code](https://github.com/Keegs-Baldwin/my_torch)**
 
@@ -43,8 +39,7 @@ A neural network engine written from scratch. Trained on 465k chess positions, i
 
 A private AI assistant that runs on local or cloud models, built in a team of 4. I designed the agent loop, tool system and model clients.
 
-<img src="https://skillicons.dev/icons?i=py" height="28" alt="Python" title="Python">
-<img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker">
+<p><img src="https://skillicons.dev/icons?i=py" height="28" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker"></p>
 
 **[View code](https://github.com/Keegs-Baldwin/sensai)**
 
@@ -55,12 +50,7 @@ A private AI assistant that runs on local or cloud models, built in a team of 4.
 
 A widget dashboard with live weather, GitHub, YouTube and stock data, built in a team of 2.
 
-<img src="https://skillicons.dev/icons?i=js" height="28" alt="JavaScript" title="JavaScript">
-<img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React">
-<img src="https://skillicons.dev/icons?i=express" height="28" alt="Express" title="Express">
-<img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL">
-<img src="https://skillicons.dev/icons?i=redis" height="28" alt="Redis" title="Redis">
-<img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker">
+<p><img src="https://skillicons.dev/icons?i=js" height="28" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=express" height="28" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL"> <img src="https://skillicons.dev/icons?i=redis" height="28" alt="Redis" title="Redis"> <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker"></p>
 
 **[View code](https://github.com/Keegs-Baldwin/dashboard)**
 
@@ -73,11 +63,7 @@ A widget dashboard with live weather, GitHub, YouTube and stock data, built in a
 
 A map-based job platform, built in a team of 6. I built the admin analytics pages and login.
 
-<img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" title="TypeScript">
-<img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js">
-<img src="https://skillicons.dev/icons?i=prisma" height="28" alt="Prisma" title="Prisma">
-<img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL">
-<img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker">
+<p><img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=prisma" height="28" alt="Prisma" title="Prisma"> <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL"> <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker"></p>
 
 **[View code](https://github.com/Keegs-Baldwin/GeoEmploi)**
 
@@ -88,11 +74,7 @@ A map-based job platform, built in a team of 6. I built the admin analytics page
 
 A five-service voting app deployed to Azure with autoscaling and rolling updates, in a team of 2.
 
-<img src="https://skillicons.dev/icons?i=kubernetes" height="28" alt="Kubernetes" title="Kubernetes">
-<img src="https://skillicons.dev/icons?i=azure" height="28" alt="Azure" title="Azure">
-<img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker">
-<img src="https://skillicons.dev/icons?i=redis" height="28" alt="Redis" title="Redis">
-<img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL">
+<p><img src="https://skillicons.dev/icons?i=kubernetes" height="28" alt="Kubernetes" title="Kubernetes"> <img src="https://skillicons.dev/icons?i=azure" height="28" alt="Azure" title="Azure"> <img src="https://skillicons.dev/icons?i=docker" height="28" alt="Docker" title="Docker"> <img src="https://skillicons.dev/icons?i=redis" height="28" alt="Redis" title="Redis"> <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL"></p>
 
 **[View code](https://github.com/Keegs-Baldwin/bernstein)**
 
@@ -105,9 +87,7 @@ A five-service voting app deployed to Azure with autoscaling and rolling updates
 
 Digital loyalty cards for local shops, with a customer app, a staff app and a website.
 
-<img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js">
-<img src="https://skillicons.dev/icons?i=flutter" height="28" alt="Flutter" title="Flutter">
-<img src="https://skillicons.dev/icons?i=firebase" height="28" alt="Firebase" title="Firebase">
+<p><img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=flutter" height="28" alt="Flutter" title="Flutter"> <img src="https://skillicons.dev/icons?i=firebase" height="28" alt="Firebase" title="Firebase"></p>
 
 **[Website](https://www.eazistamp.com)** · **[App Store](https://apps.apple.com/app/id6770093592)** · **[Google Play](https://play.google.com/store/apps/details?id=com.eazistamp.staffapp)**
 
@@ -118,8 +98,7 @@ Digital loyalty cards for local shops, with a customer app, a staff app and a we
 
 A command-line tool that tidies a repo by sorting its files into folders by extension.
 
-<img src="https://skillicons.dev/icons?i=js" height="28" alt="JavaScript" title="JavaScript">
-<img src="https://skillicons.dev/icons?i=nodejs" height="28" alt="Node.js" title="Node.js">
+<p><img src="https://skillicons.dev/icons?i=js" height="28" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=nodejs" height="28" alt="Node.js" title="Node.js"></p>
 
 **[View code](https://github.com/Keegs-Baldwin/repo_sorter)** · **[npm](https://www.npmjs.com/package/repo_sorter)**
 
@@ -133,34 +112,15 @@ A command-line tool that tidies a repo by sorting its files into folders by exte
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" title="Python">
-<img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" title="C++">
-<img src="https://skillicons.dev/icons?i=c" height="40" alt="C" title="C">
-<img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript" title="TypeScript">
-<img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript">
-<img src="https://skillicons.dev/icons?i=dart" height="40" alt="Dart" title="Dart">
-<img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" title="Java">
+<p><img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" title="C++"> <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" title="C"> <img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript" title="TypeScript"> <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=dart" height="40" alt="Dart" title="Dart"> <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" title="Java"></p>
 
 **Apps and data**
 
-<img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React">
-<img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="Next.js" title="Next.js">
-<img src="https://skillicons.dev/icons?i=flutter" height="40" alt="Flutter" title="Flutter">
-<img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" title="Node.js">
-<img src="https://skillicons.dev/icons?i=express" height="40" alt="Express" title="Express">
-<img src="https://skillicons.dev/icons?i=prisma" height="40" alt="Prisma" title="Prisma">
-<img src="https://skillicons.dev/icons?i=postgres" height="40" alt="PostgreSQL" title="PostgreSQL">
-<img src="https://skillicons.dev/icons?i=redis" height="40" alt="Redis" title="Redis">
-<img src="https://skillicons.dev/icons?i=firebase" height="40" alt="Firebase" title="Firebase">
+<p><img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="Next.js" title="Next.js"> <img src="https://skillicons.dev/icons?i=flutter" height="40" alt="Flutter" title="Flutter"> <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" title="Node.js"> <img src="https://skillicons.dev/icons?i=express" height="40" alt="Express" title="Express"> <img src="https://skillicons.dev/icons?i=prisma" height="40" alt="Prisma" title="Prisma"> <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="PostgreSQL" title="PostgreSQL"> <img src="https://skillicons.dev/icons?i=redis" height="40" alt="Redis" title="Redis"> <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="Firebase" title="Firebase"></p>
 
 **Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker" title="Docker">
-<img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="Kubernetes" title="Kubernetes">
-<img src="https://skillicons.dev/icons?i=azure" height="40" alt="Azure" title="Azure">
-<img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="GitHub Actions" title="GitHub Actions">
-<img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" title="Linux">
-<img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" title="Git">
+<p><img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker" title="Docker"> <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="Kubernetes" title="Kubernetes"> <img src="https://skillicons.dev/icons?i=azure" height="40" alt="Azure" title="Azure"> <img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="GitHub Actions" title="GitHub Actions"> <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" title="Linux"> <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" title="Git"></p>
 
 **AI:** LLM tool calling, MCP, RAG, Ollama, neural networks
 
