@@ -1,68 +1,66 @@
-# Hi there, I'm **Keigan Baldwin** 👋
+# Hi, I'm Keigan 👋
 
-[![Email](https://img.shields.io/badge/Email-keiganbaldwin@gmail.com-blue?style=for-the-badge)](mailto:keiganbaldwin@gmail.com)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge)](http://www.linkedin.com/in/keigan-baldwin)
+I'm a third-year software engineering student at **Epitech Barcelona** and the founder of **[Eazistamp](https://www.eazistamp.com)**, a digital loyalty card platform for cafés and other local shops. Away from the keyboard, I'm usually kitesurfing.
 
-## I'm a Second-Year Computer Science Student at Epitech Barcelona
+[LinkedIn](https://www.linkedin.com/in/keigan-baldwin) · [eazistamp.com](https://www.eazistamp.com)
 
-- 🔭 Currently learning through hands-on projects and exploring new technologies.
-- 🌱 I’m continuously learning and expanding my skills in software development.
-- 👯 I’m open to collaborating with like-minded developers.
-- 🥅 My goal for 2025: Deliver quality projects and grow professionally.
-- ⚡ Fun fact: I love kitesurfing using the power of the wind to glide across the water and air!
+## ♟️ Play chess against my bot
 
+Everyone who visits shares this one game. Click a move, submit the issue it opens, then refresh after about a minute to see the bot's reply.
 
-## Projects
+<!-- CHESS:START -->
+<img src="chess_game/board-1-0.svg" width="400" alt="Current chess board">
 
-### 🐚 Minishell – Project 1
+**You are White. Pick a move:**
 
-A custom UNIX shell written in C that mimics basic behavior of TCSH.  
-It supports built-in commands (`cd`, `env`, `setenv`, etc.), command execution via `PATH`, and advanced features like pipes (`|`), and redirections (`>`, `>>`, `<`).  
-This project helped me understand core concepts of UNIX system programming such as process management, piping, and environment handling.
+| Piece | Moves |
+| --- | --- |
+| ♘ Knight b1 | [Na3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb1a3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Nc3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb1c3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♘ Knight g1 | [Nf3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg1f3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Nh3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg1h3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn a2 | [a3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ca2a3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [a4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ca2a4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn b2 | [b3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb2b3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [b4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb2b4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn c2 | [c3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cc2c3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [c4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cc2c4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn d2 | [d3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd2d3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [d4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd2d4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn e2 | [e3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ce2e3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [e4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ce2e4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn f2 | [f3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf2f3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [f4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf2f4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn g2 | [g3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg2g3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [g4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg2g4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| ♙ Pawn h2 | [h3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ch2h3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [h4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ch2h4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
 
-**Technologies used:** C, Makefile, POSIX system calls, UNIX environment
+Score: visitors 0, bot 0, draws 0
+<!-- CHESS:END -->
 
-🔗 [GitHub Repository](https://github.com/Keegs-Baldwin/my_shell)
+<sub>Runs on GitHub Actions and a small Python search. [See the code](chess_game/play.py).</sub>
 
+## What I've built
 
-### ✈️ My Radar – Project 2
+**[Eazistamp](https://www.eazistamp.com)** · Next.js, Flutter, Firebase, Stripe<br>
+Stamp cards that live on your phone instead of in your wallet. It has a customer app, a staff app and a website, and has reached 700+ customers.
 
-A real-time 2D air traffic control simulation written in **C**, using the **CSFML** graphics library.  
-The program handles aircraft movement, collision detection, and tower protection zones in a dynamic environment. It visually represents air traffic, simulates interactions, and terminates when all aircrafts have landed or been destroyed.
+**my_torch** · C++17<br>
+A neural network engine written from scratch, with backpropagation, Adam and dropout. Trained on 465k chess positions, it detects check with 92% accuracy.
 
-**Objective:** Learn graphics programming, real-time simulations, and complex logic in C.  
-**Technologies used:** C, CSFML, Makefile
+**Sensai** · Python, Ollama, MCP<br>
+A private AI assistant that runs on local or cloud models, built in a team of 4. I designed the core: the agent loop, the tool system and the model clients.
 
-🔗 [GitHub Repository](https://github.com/Keegs-Baldwin/my_radar/)
+**[AREA](https://github.com/polcortadellas/AREA)** · TypeScript, React, React Native, Go<br>
+A Zapier-style automation platform, built in a team of 4. I worked on the web and Android clients, including the workflow builder and accessibility.
 
-### 🎮 Slyna's Adventure – Project 3
+**Bernstein** · Kubernetes, Azure<br>
+A five-service voting app deployed to Azure with autoscaling and rolling updates, built in a team of 2.
 
-A 2D platformer developed during a 48-hour Game Jam hosted by **IO Interactive** and **Epitech**.  
-I collaborated in a team of 5 as a **developer using Godot (v4.3)**. We built the entire game—including assets and logic—from scratch during the jam.
+<details>
+<summary>Earlier projects</summary>
+<br>
 
-The game features unique enemies, custom artwork, level progression, and polished player mechanics.  
-It was a great opportunity to dive into game development while learning how to collaborate effectively within a small, focused team.
+- **[my_shell](https://github.com/Keegs-Baldwin/my_shell)**: a UNIX shell in C with pipes and redirections
+- **[my_radar](https://github.com/Keegs-Baldwin/my_radar)**: a 2D air traffic simulation in C and CSFML
+- **[Slyna's Adventure](https://github.com/CarrotCake002/IOI_Game_Jam)**: a Godot platformer made in 48 hours at a game jam
 
-**Objective:** Explore game development fundamentals and teamwork under time pressure.  
-**Technologies used:** GDScript, Godot 4.3, Git, Aseprite (for sprite work)
+</details>
 
-🔗 [GitHub Repository](https://github.com/CarrotCake002/IOI_Game_Jam)
+## What I work with
 
-
-
-
-### Languages and Tools:
-
-[<img align="left" alt="C" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" style="padding-right:10px;" />](#)
-[<img align="left" alt="Visual Studio Code" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="padding-right:10px;" />](#)
-[<img align="left" alt="Git" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="padding-right:10px;" />](#)
-[<img align="left" alt="Java" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" style="padding-right:10px;" />](#)
-[<img align="left" alt="Docker" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="padding-right:10px;" />](#)
-[<img align="left" alt="Godot" width="32px" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Godot_icon.svg" style="padding-right:10px;" />](#)
-
-<br clear="left"/>
-
-### Connect with me:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square)](http://www.linkedin.com/in/keigan-baldwin)  
-[![Email](https://img.shields.io/badge/Email-keiganbaldwin@gmail.com-blue?style=flat-square)](mailto:keiganbaldwin@gmail.com)
+**Languages:** Python, C++, C, TypeScript, Dart, Java<br>
+**Apps:** React, Next.js, React Native, Flutter, Firebase, PostgreSQL<br>
+**AI:** LLM tool calling, MCP, RAG, Ollama, neural networks<br>
+**Infrastructure:** Docker, Kubernetes, Azure, GitHub Actions, Linux
