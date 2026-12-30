@@ -1,69 +1,94 @@
-# Hi, I'm Keigan 👋
+# Keigan Baldwin
 
-I'm a third-year software engineering student at **Epitech Barcelona** and the founder of **[Eazistamp](https://www.eazistamp.com)**, a digital loyalty card platform for cafés and other local shops. Away from the keyboard, I'm usually kitesurfing.
+Third-year software engineering student at **Epitech Barcelona** and founder of **[Eazistamp](https://www.eazistamp.com)**.<br>
+Away from the keyboard, I'm usually kitesurfing.
 
-[LinkedIn](https://www.linkedin.com/in/keigan-baldwin) · [eazistamp.com](https://www.eazistamp.com)
+[LinkedIn](https://www.linkedin.com/in/keigan-baldwin) · [Eazistamp](https://www.eazistamp.com)
 
-## ♟️ Play chess against my bot
+## Featured: [Eazistamp](https://www.eazistamp.com)
 
-Everyone who visits shares this one game. Click a move, submit the issue it opens, then refresh after about a minute to see the bot's reply.
+Digital loyalty cards for cafés, salons and other local shops, used by 700+ customers. I built the customer app, the staff app and the website, with Stripe subscriptions and rotating QR codes to prevent stamp fraud.
 
-<!-- CHESS:START -->
-<img src="chess_game/board-1-2.svg" width="400" alt="Current chess board">
+`Next.js` `Flutter` `Firebase` `Stripe`
 
-**You are White. Pick a move:**
+**[Website](https://www.eazistamp.com)** · **[App Store](https://apps.apple.com/app/id6770093592)** · **[Google Play](https://play.google.com/store/apps/details?id=com.eazistamp.staffapp)**
 
-| Piece | Moves |
-| --- | --- |
-| ♘ Knight b1 | [Na3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb1a3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Nc3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb1c3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♕ Queen d1 | [Qe2](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd1e2&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Qf3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd1f3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Qg4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd1g4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Qh5](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd1h5&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♔ King e1 | [Ke2](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ce1e2&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♗ Bishop f1 | [Ba6](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf1a6&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Bb5](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf1b5&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Bc4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf1c4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Bd3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf1d3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Be2](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf1e2&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♘ Knight g1 | [Ne2](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg1e2&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Nf3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg1f3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [Nh3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg1h3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn a2 | [a3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ca2a3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [a4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ca2a4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn b2 | [b3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb2b3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [b4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cb2b4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn c2 | [c3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cc2c3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [c4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cc2c4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn d2 | [d3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd2d3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [d4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cd2d4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn f2 | [f3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf2f3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [f4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cf2f4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn g2 | [g3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg2g3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [g4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Cg2g4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn h2 | [h3](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ch2h3&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) · [h4](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ch2h4&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| ♙ Pawn e4 | [e5](https://github.com/Keegs-Baldwin/Keegs-Baldwin/issues/new?title=chess%7Cmove%7Ce4e5&body=Just%20press%20the%20green%20button%20to%20submit.%20The%20board%20updates%20in%20about%20a%20minute.) |
+## Projects
 
-Score: visitors 0, bot 0, draws 0
-<!-- CHESS:END -->
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<sub>Runs on GitHub Actions and a small Python search. [See the code](chess_game/play.py).</sub>
+### [AREA](https://github.com/polcortadellas/AREA)
 
-## What I've built
-
-**[Eazistamp](https://www.eazistamp.com)** · Next.js, Flutter, Firebase, Stripe<br>
-Stamp cards that live on your phone instead of in your wallet. It has a customer app, a staff app and a website, and has reached 700+ customers.
-
-**my_torch** · C++17<br>
-A neural network engine written from scratch, with backpropagation, Adam and dropout. Trained on 465k chess positions, it detects check with 92% accuracy.
-
-**Sensai** · Python, Ollama, MCP<br>
-A private AI assistant that runs on local or cloud models, built in a team of 4. I designed the core: the agent loop, the tool system and the model clients.
-
-**[AREA](https://github.com/polcortadellas/AREA)** · TypeScript, React, React Native, Go<br>
 A Zapier-style automation platform, built in a team of 4. I worked on the web and Android clients, including the workflow builder and accessibility.
 
-**Bernstein** · Kubernetes, Azure<br>
-A five-service voting app deployed to Azure with autoscaling and rolling updates, built in a team of 2.
+`TypeScript` `React` `React Native` `Go`
 
-<details>
-<summary>Earlier projects</summary>
-<br>
+**[View code](https://github.com/polcortadellas/AREA)**
 
-- **[my_shell](https://github.com/Keegs-Baldwin/my_shell)**: a UNIX shell in C with pipes and redirections
-- **[my_radar](https://github.com/Keegs-Baldwin/my_radar)**: a 2D air traffic simulation in C and CSFML
-- **[Slyna's Adventure](https://github.com/CarrotCake002/IOI_Game_Jam)**: a Godot platformer made in 48 hours at a game jam
+</td>
+<td width="50%" valign="top">
 
-</details>
+### my_torch
 
-## What I work with
+A neural network engine written from scratch. Trained on 465k chess positions, it detects check with 92% accuracy.
 
-**Languages:** Python, C++, C, TypeScript, Dart, Java<br>
-**Apps:** React, Next.js, React Native, Flutter, Firebase, PostgreSQL<br>
-**AI:** LLM tool calling, MCP, RAG, Ollama, neural networks<br>
-**Infrastructure:** Docker, Kubernetes, Azure, GitHub Actions, Linux
+`C++17` `Neural networks`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Sensai
+
+A private AI assistant that runs on local or cloud models, built in a team of 4. I designed the agent loop, tool system and model clients.
+
+`Python` `Ollama` `MCP`
+
+</td>
+<td width="50%" valign="top">
+
+### Bernstein
+
+A five-service voting app on Azure with autoscaling and rolling updates, built in a team of 2.
+
+`Kubernetes` `Azure` `Docker` `Redis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### GeoEmploi
+
+A map-based job platform, built in a team of 6. I built the admin analytics pages and login.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### [repo_sorter](https://github.com/Keegs-Baldwin/repo_sorter)
+
+A command-line tool that tidies a repo by sorting its files into folders by extension.
+
+`JavaScript` `Node.js`
+
+**[View code](https://github.com/Keegs-Baldwin/repo_sorter)** · **[npm](https://www.npmjs.com/package/repo_sorter)**
+
+</td>
+</tr>
+</table>
+
+**Earlier work:** [my_shell](https://github.com/Keegs-Baldwin/my_shell), a UNIX shell in C · [my_radar](https://github.com/Keegs-Baldwin/my_radar), an air traffic simulation in C · [Slyna's Adventure](https://github.com/CarrotCake002/IOI_Game_Jam), a 48-hour game jam platformer
+
+## Skills
+
+| | |
+| --- | --- |
+| **Languages** | Python, C++, C, TypeScript, Dart, Java |
+| **Apps** | React, Next.js, React Native, Flutter, Firebase, PostgreSQL |
+| **AI** | LLM tool calling, MCP, RAG, Ollama, neural networks |
+| **Infrastructure** | Docker, Kubernetes, Azure, GitHub Actions, Linux |
