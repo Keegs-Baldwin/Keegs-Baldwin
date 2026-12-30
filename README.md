@@ -1,7 +1,7 @@
 # Keigan Baldwin
 
 Third-year software engineering student at **Epitech Barcelona**.<br>
-Away from the keyboard, I'm usually kitesurfing.
+Away from the keyboard, I'm usually kitesurfing or climbing.
 
 [LinkedIn](https://www.linkedin.com/in/keigan-baldwin)
 
